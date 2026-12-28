@@ -51,7 +51,7 @@ Key metrics include:
 - Bad Loan Funded Amount
 - Bad Loan Received Amount
 
-The page also provides loan-status-level comparisons for Fully Paid, Charged Off, and Current loans. :contentReference[oaicite:0]{index=0}
+The page also provides loan-status-level comparisons for Fully Paid, Charged Off, and Current loans.
 
 ### 2. Overview
 
@@ -67,7 +67,7 @@ The analysis includes:
 - Good vs. bad loan analysis
 - Filtering by loan status, address state, purpose, and grade
 
-These views help examine how loan applications are distributed across different loan and borrower characteristics. :contentReference[oaicite:1]{index=1}
+These views help examine how loan applications are distributed across different loan and borrower characteristics.
 
 ### 3. Details
 
@@ -86,7 +86,7 @@ The table includes fields such as:
 - Installment
 - Total Received Amount
 
-This view allows individual loan records to be examined alongside their financial and classification attributes. :contentReference[oaicite:2]{index=2}
+This view allows individual loan records to be examined alongside their financial and classification attributes.
 
 ## 📈 Key Metrics
 
