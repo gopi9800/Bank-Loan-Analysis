@@ -25,7 +25,7 @@ int_rate float not null,
 loan_amount float not null,
 total_acc int not null,
 total_payment float not null
-)
+);
 
 -- Queries
 
@@ -47,7 +47,7 @@ select round(avg(int_rate)::numeric*100,2) as avg_interest_rate from bank_loan;
 
 -- 5.Average Debt to Income Ratio
 
-select round(avg(dti)::numeric * 100,2) as debt_to_income_ratio from bank_loan
+select round(avg(dti)::numeric * 100,2) as debt_to_income_ratio from bank_loan;
 
 -- 6.Finding Good Loan Percentage
 
